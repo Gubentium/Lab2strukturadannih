@@ -1,0 +1,7 @@
+C:\Users\Иванова Ира\source\repos\lab2strukturidannh\lab2strukturidannh\bin\Debug\lab2strukturidannh.exe.config
+C:\Users\Иванова Ира\source\repos\lab2strukturidannh\lab2strukturidannh\bin\Debug\lab2strukturidannh.exe
+C:\Users\Иванова Ира\source\repos\lab2strukturidannh\lab2strukturidannh\bin\Debug\lab2strukturidannh.pdb
+C:\Users\Иванова Ира\source\repos\lab2strukturidannh\lab2strukturidannh\obj\Debug\lab2strukturidannh.csproj.AssemblyReference.cache
+C:\Users\Иванова Ира\source\repos\lab2strukturidannh\lab2strukturidannh\obj\Debug\lab2strukturidannh.csproj.CoreCompileInputs.cache
+C:\Users\Иванова Ира\source\repos\lab2strukturidannh\lab2strukturidannh\obj\Debug\lab2strukturidannh.exe
+C:\Users\Иванова Ира\source\repos\lab2strukturidannh\lab2strukturidannh\obj\Debug\lab2strukturidannh.pdb
