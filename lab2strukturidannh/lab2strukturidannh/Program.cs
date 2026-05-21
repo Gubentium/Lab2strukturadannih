@@ -157,7 +157,9 @@ namespace MatrixMultiplication
     class PerformanceTester
     {
         private const int MATRIX_SIZE = 1024;
-
+        // Я забыла снова вставить свою фамилию и группу ТТ надеюсь вы просмотрите вариант в гитхабе
+private const string AUTHOR_NAME = "Иванова Ирина Геннадьевна";
+    private const string GROUP_NUMBER = "090304-РПИб-о25";
         /// <summary>
         /// Генерация случайной матрицы заданного размера
         /// </summary>
